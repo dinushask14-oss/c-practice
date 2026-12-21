@@ -3,7 +3,7 @@ int main (void){
     
 
 
-printf("Dinusha Embedded world!);
+printf("Hello Embedded world!");
 return 0;
 }
 
